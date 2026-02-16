@@ -1,0 +1,92 @@
+[2025-03-26 10:40:35] Binding values for box: {"layout_id":7,"box_name":"Box 1","pos_x":0,"pos_y":10,"pos_z":1,"width":826,"height":1068,"content_type":"rich_text","content":"<img src=\"uploads\/media_67e3add519d8d.png\" alt=\"Uploaded image\" style=\"max-width:100%;max-height:100...","image_url":null,"video_url":null,"qr_code_url":null,"background_color":"rgb(255, 255, 255)","border_style":"2px solid #e0e0e0"}
+[2025-03-26 10:41:36] Binding values for box: {"layout_id":7,"box_name":"Box 1","pos_x":0,"pos_y":10,"pos_z":1,"width":826,"height":1068,"content_type":"rich_text","content":"<img src=\"uploads\/media_67e3add519d8d.png\" alt=\"Uploaded image\" style=\"max-width:100%;max-height:100...","image_url":null,"video_url":null,"qr_code_url":null,"background_color":"rgb(255, 255, 255)","border_style":"2px solid #e0e0e0"}
+[2025-03-26 10:41:57] Binding values for box: {"layout_id":7,"box_name":"Box 1","pos_x":0,"pos_y":10,"pos_z":1,"width":826,"height":1068,"content_type":"rich_text","content":"<img src=\"uploads\/media_67e3add519d8d.png\" alt=\"Uploaded image\" style=\"max-width:100%;max-height:100...","image_url":null,"video_url":null,"qr_code_url":null,"background_color":"rgb(255, 255, 255)","border_style":"2px solid #e0e0e0"}
+[2025-03-26 10:42:54] Binding values for box: {"layout_id":7,"box_name":"Box 1","pos_x":0,"pos_y":10,"pos_z":1,"width":826,"height":1068,"content_type":"rich_text","content":"<img src=\"uploads\/media_67e3add519d8d.png\" alt=\"Uploaded image\" style=\"max-width:100%;max-height:100...","image_url":null,"video_url":null,"qr_code_url":null,"background_color":"rgb(255, 255, 255)","border_style":"2px solid #e0e0e0"}
+[2025-03-26 10:43:56] Binding values for box: {"layout_id":7,"box_name":"Box 1","pos_x":0,"pos_y":10,"pos_z":1,"width":826,"height":1068,"content_type":"rich_text","content":"<img src=\"uploads\/media_67e3add519d8d.png\" alt=\"Uploaded image\" style=\"max-width:100%;max-height:100...","image_url":null,"video_url":null,"qr_code_url":null,"background_color":"rgb(255, 255, 255)","border_style":"2px solid #e0e0e0"}
+[2025-03-26 10:46:27] Binding values for box: {"layout_id":7,"box_name":"Box 1","pos_x":0,"pos_y":10,"pos_z":1,"width":826,"height":1068,"content_type":"rich_text","content":"<img src=\"uploads\/media_67e3ccda0edd4.png\" alt=\"Uploaded image\" style=\"max-width:100%;max-height:100...","image_url":null,"video_url":null,"qr_code_url":null,"background_color":"rgb(255, 255, 255)","border_style":"2px solid #e0e0e0"}
+[2025-03-26 10:47:16] Binding values for box: {"layout_id":5,"box_name":"Box 1","pos_x":0,"pos_y":0,"pos_z":1,"width":945,"height":1057,"content_type":"text","content":"<textarea class=\"box-content\" placeholder=\"Enter text content...\"><\/textarea><div class=\"resize-hand...","image_url":null,"video_url":null,"qr_code_url":null,"background_color":"rgb(255, 255, 255)","border_style":"2px solid rgb(224, 224, 224)"}
+[2025-03-26 10:47:56] Raw input received: {"layout_id":7,"layout_name":"Layout 1","template_id":2,"boxes":[{"id":"Box 1","box_id":"238","content":"<img src=\"uploads/media_67e3add519d8d.png\" alt=\"Uploaded image\" style=\"max-width:100%;max-height:100%;\"><div class=\"resize-handle top-left\"></div><div class=\"resize-handle top-right\"></...
+[2025-03-26 10:47:56] Layout name: Layout 1
+[2025-03-26 10:47:56] Content type column exists: Yes
+[2025-03-26 10:47:56] Background color column exists: Yes
+[2025-03-26 10:47:56] Border style column exists: Yes
+[2025-03-26 10:47:56] Box 0 content length: 4064
+[2025-03-26 10:47:56] Box 1 content length: 4121
+[2025-03-26 10:47:56] Box 2 content length: 540
+[2025-03-26 10:48:03] Raw input received: {"layout_id":7,"layout_name":"Layout 1","template_id":2,"boxes":[{"id":"Box 1","box_id":"241","content":"<img src=\"uploads/media_67e3add519d8d.png\" alt=\"Uploaded image\" style=\"max-width:100%;max-height:100%;\"><div class=\"resize-handle top-left\"></div><div class=\"resize-handle top-right\"></...
+[2025-03-26 10:48:03] Layout name: Layout 1
+[2025-03-26 10:48:03] Content type column exists: Yes
+[2025-03-26 10:48:03] Background color column exists: Yes
+[2025-03-26 10:48:03] Border style column exists: Yes
+[2025-03-26 10:48:03] Box 0 content length: 4394
+[2025-03-26 10:48:03] Box 1 content length: 4451
+[2025-03-26 10:48:08] Raw input received: {"layout_id":7,"layout_name":"Layout 1","template_id":2,"boxes":[{"id":"Box 1","box_id":"244","content":"<img src=\"uploads/media_67e3add519d8d.png\" alt=\"Uploaded image\" style=\"max-width:100%;max-height:100%;\"><div class=\"resize-handle top-left\"></div><div class=\"resize-handle top-right\"></...
+[2025-03-26 10:48:08] Layout name: Layout 1
+[2025-03-26 10:48:09] Content type column exists: Yes
+[2025-03-26 10:48:09] Background color column exists: Yes
+[2025-03-26 10:48:09] Border style column exists: Yes
+[2025-03-26 10:48:09] Box 0 content length: 4724
+[2025-03-26 10:48:09] Box 1 content length: 4781
+[2025-03-26 10:48:22] Raw input received: {"layout_id":3,"layout_name":"ha?","template_id":1,"boxes":[{"id":"Box 1","box_id":"37","content":"Box 1<div class=\"resize-handle top-left\"></div><div class=\"resize-handle top-right\"></div><div class=\"resize-handle bottom-left\"></div><div class=\"resize-handle bottom-right\"></div><div class=\...
+[2025-03-26 10:48:22] Layout name: ha?
+[2025-03-26 10:48:22] Content type column exists: Yes
+[2025-03-26 10:48:22] Background color column exists: Yes
+[2025-03-26 10:48:22] Border style column exists: Yes
+[2025-03-26 10:48:22] Box 0 content length: 1325
+[2025-03-26 10:48:22] Box 1 content length: 1325
+[2025-03-26 10:48:22] Box 2 content length: 1325
+[2025-03-26 10:48:22] Box 3 content length: 1325
+[2025-03-26 10:48:33] Raw input received: {"layout_id":3,"layout_name":"ha?","template_id":1,"boxes":[{"id":"Box 1","box_id":"248","content":"<p>Box 1</p><p><br></p><p><br></p><p><br></p><p>asdasdasdasd</p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><...
+[2025-03-26 10:48:33] Layout name: ha?
+[2025-03-26 10:48:34] Content type column exists: Yes
+[2025-03-26 10:48:34] Background color column exists: Yes
+[2025-03-26 10:48:34] Border style column exists: Yes
+[2025-03-26 10:48:34] Box 0 content length: 460
+[2025-03-26 10:48:34] Box 1 content length: 1655
+[2025-03-26 10:48:34] Box 2 content length: 1655
+[2025-03-26 10:48:34] Box 3 content length: 1655
+[2025-03-26 10:48:47] Raw input received: {"layout_id":3,"layout_name":"ha?","template_id":1,"boxes":[{"id":"Box 1","box_id":"252","content":"<p>Box 1</p><p><br></p><p><br></p><p><br></p><p>asdasdasdasd</p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><...
+[2025-03-26 10:48:47] Layout name: ha?
+[2025-03-26 10:48:47] Content type column exists: Yes
+[2025-03-26 10:48:47] Background color column exists: Yes
+[2025-03-26 10:48:47] Border style column exists: Yes
+[2025-03-26 10:48:47] Box 0 content length: 790
+[2025-03-26 10:48:47] Box 1 content length: 1985
+[2025-03-26 10:48:47] Box 2 content length: 1985
+[2025-03-26 10:48:47] Box 3 content length: 1985
+[2025-03-26 10:48:57] Raw input received: {"layout_id":3,"layout_name":"ha?","template_id":1,"boxes":[{"id":"Box 1","box_id":"256","content":"<p>Box 1</p><p><br></p><p><br></p><p><br></p><p>asdasdasdasd</p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><...
+[2025-03-26 10:48:57] Layout name: ha?
+[2025-03-26 10:48:58] Content type column exists: Yes
+[2025-03-26 10:48:58] Background color column exists: Yes
+[2025-03-26 10:48:58] Border style column exists: Yes
+[2025-03-26 10:48:58] Box 0 content length: 1120
+[2025-03-26 10:48:58] Box 1 content length: 2315
+[2025-03-26 10:48:58] Box 2 content length: 2315
+[2025-03-26 10:48:58] Box 3 content length: 2315
+[2025-03-26 10:49:06] Raw input received: {"layout_id":3,"layout_name":"ha?","template_id":1,"boxes":[{"id":"Box 1","box_id":"260","content":"<p>Box 1</p><p><br></p><p><br></p><p><br></p><p>asdasdasdasd</p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><...
+[2025-03-26 10:49:06] Layout name: ha?
+[2025-03-26 10:49:06] Content type column exists: Yes
+[2025-03-26 10:49:06] Background color column exists: Yes
+[2025-03-26 10:49:06] Border style column exists: Yes
+[2025-03-26 10:49:06] Box 0 content length: 1450
+[2025-03-26 10:49:06] Box 1 content length: 2645
+[2025-03-26 10:49:06] Box 2 content length: 2645
+[2025-03-26 10:49:06] Box 3 content length: 2645
+[2025-03-26 10:49:06] Raw input received: {"layout_id":3,"layout_name":"ha?","template_id":1,"boxes":[{"id":"Box 1","box_id":"260","content":"<p>Box 1</p><p><br></p><p><br></p><p><br></p><p>asdasdasdasd</p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><...
+[2025-03-26 10:49:06] Layout name: ha?
+[2025-03-26 10:49:06] Content type column exists: Yes
+[2025-03-26 10:49:06] Background color column exists: Yes
+[2025-03-26 10:49:06] Border style column exists: Yes
+[2025-03-26 10:49:06] Box 0 content length: 1450
+[2025-03-26 10:49:06] Box 1 content length: 2645
+[2025-03-26 10:49:06] Box 2 content length: 2645
+[2025-03-26 10:49:06] Box 3 content length: 2645
+[2025-03-26 10:49:06] Raw input received: {"layout_id":3,"layout_name":"ha?","template_id":1,"boxes":[{"id":"Box 1","box_id":"268","content":"<p>Box 1</p><p><br></p><p><br></p><p><br></p><p>asdasdasdasd</p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><...
+[2025-03-26 10:49:06] Layout name: ha?
+[2025-03-26 10:49:07] Content type column exists: Yes
+[2025-03-26 10:49:07] Background color column exists: Yes
+[2025-03-26 10:49:07] Border style column exists: Yes
+[2025-03-26 10:49:07] Box 0 content length: 1780
+[2025-03-26 10:49:07] Box 1 content length: 2975
+[2025-03-26 10:49:07] Box 2 content length: 2975
+[2025-03-26 10:49:07] Box 3 content length: 2975
